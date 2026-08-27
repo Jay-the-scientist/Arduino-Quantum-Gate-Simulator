@@ -4,7 +4,7 @@ Interactive two-qubit teaching model built with Arduino to demonstrate simplifie
 
 ## Demo
 
-![Arduino Quantum Gate Simulator Demo](images/demo-thumbnail.png)](https://canva.link/ki33xc0jbzy89s5)
+[![Arduino Quantum Gate Simulator Demo](images/demo-thumbnail.png)](https://canva.link/ki33xc0jbzy89s5)
 
 ## Project Overview
 
